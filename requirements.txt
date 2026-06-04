@@ -1,0 +1,6 @@
+numpy
+sounddevice
+SpeechRecognition
+pywin32
+pygame
+groq

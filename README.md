@@ -9,16 +9,51 @@ This repository contains sample Python scripts for experimentation and learning.
 - `jarvis.py` - Main assistant-style script.
 - `python.py` - A general Python sample file.
 - `pythontest.py` - Test or demo script.
-- `3d.py` - Newly added 3D-related script.
+- `3d.py` - A basic 3D demo using `pygame`.
+- `run.py` - Starter launcher for the scripts.
 
-## Usage
+## Requirements
 
-Run the scripts with Python:
+Install the required packages before running any script:
 
 ```bash
-python <script-name>.py
+pip install -r requirements.txt
+```
+
+## Environment Variables
+
+The repository uses environment variables for API keys. Create a `.env` file or export the variables before running the scripts.
+
+Example `.env` content:
+
+```text
+OPENAI_API_KEY=your_openai_key_here
+GROQ_API_KEY=your_groq_key_here
+```
+
+If you use PowerShell:
+
+```powershell
+$env:OPENAI_API_KEY = "your_openai_key_here"
+$env:GROQ_API_KEY = "your_groq_key_here"
+```
+
+## Common Usage
+
+Run the starter script:
+
+```bash
+python run.py jarvis
+```
+
+Run another script directly:
+
+```bash
+python 3d.py
 ```
 
 ## Notes
 
-This repo is configured as a Python demo workspace and includes a standard `.gitignore` for Python environments.
+- Keep API keys out of source control.
+- The `requirements.txt` file captures the main dependencies used by the repository.
+- `.gitignore` already excludes virtual environments, editor settings, and `.env` files.
